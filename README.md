@@ -112,4 +112,3 @@ Student-Management-System-Testing/
 
 **Role:** Manual QA Tester  
 **Skills:** Test Planning · Test Case Design · Bug Reporting · Test Execution · Documentation  
-**Target:** Healthians – QA Tester Role
